@@ -55,9 +55,14 @@ The Banking Fraud Detection & Analytics Platform is designed to simulate a real-
 banking-fraud-analytics-platform/
 │
 ├── app.py
-├── create_database.py
-├── database/
-│   └── banking_fraud.db
+├── create_data.py
+├── data/
+│   └──banking_transactions.csv
+└── screenshots/
+    ├── home.png
+    ├── dashboard.png
+    ├── charts.png
+    └── insights.png
 ├── requirements.txt
 └── README.md
 ```
@@ -69,7 +74,7 @@ banking-fraud-analytics-platform/
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/banking-fraud-analytics-platform.git
+git clone https://github.com/kbasani11/banking-fraud-analytics-platform.git
 ```
 
 Navigate to the project folder:
